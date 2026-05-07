@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #10b981;
+  --color-brand-bg: #09090b;
+  --color-brand-card: #18181b;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-zinc-100 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .dashboard-card {
+    @apply bg-brand-card border border-zinc-800 rounded-xl p-6 transition-all hover:border-zinc-700;
+  }
+}

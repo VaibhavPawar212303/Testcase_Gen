@@ -1,0 +1,6 @@
+{
+  "name": "A-TCG: Autonomous Test Case Generator",
+  "description": "An AI-powered QA engineering framework that generates high-precision test cases from Jira/ClickUp tickets and automated UI discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI-native generation", "Web Discovery", "Jira/ClickUp Integration"]
+}
